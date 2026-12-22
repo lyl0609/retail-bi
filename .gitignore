@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 原始数据(大文件不入库,下载地址见 data/raw/README.md)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.xlsx
+
+# 环境变量与密钥(含数据库密码、API key)
+.env
+
+# 课程说明(本地参考资料,不入库)
+课程说明.pdf
+
+# IDE
+.idea/
+.vscode/
+
+# Word 临时锁文件与本地封面模板
+~$*
+报告封面.docx
+
+# 本地开发过程记录(不纳入课程仓库)
+docs/design-docs/

@@ -1,0 +1,8 @@
+# 版本与开发环境(.venv)一致,便于复现
+pandas==3.0.6
+openpyxl==3.1.5
+psycopg2-binary==2.9.13
+SQLAlchemy==2.1.6
+python-dotenv==1.2.4
+fastapi==0.159.1
+uvicorn==0.54.0
